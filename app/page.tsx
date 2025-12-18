@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "motion/react";
-import Start from "./components/Start";
+import Start from "./(components)/Start";
 const page = () => {
   return (
     <>

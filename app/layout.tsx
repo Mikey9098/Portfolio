@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Tiny5 } from "next/font/google";
 import "./globals.css";
-import { PreventZoom } from "./components/PreventZoom";
+import { PreventZoom } from "./(components)/PreventZoom";
 
 const tiny5Sans = Tiny5({
   variable: "--font-tiny",
